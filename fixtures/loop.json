@@ -1,0 +1,37 @@
+[
+  {
+    "seq": 1,
+    "line": 1,
+    "kind": "assign",
+    "changes": [{ "name": "total", "value": 0 }],
+    "explain": "total is set to 0"
+  },
+  {
+    "seq": 2,
+    "line": 2,
+    "kind": "loop",
+    "changes": [{ "name": "i", "value": 0 }],
+    "explain": "loop starts, i is 0"
+  },
+  {
+    "seq": 3,
+    "line": 3,
+    "kind": "assign",
+    "changes": [{ "name": "total", "value": 0 }],
+    "explain": "total = 0 + 0"
+  },
+  {
+    "seq": 4,
+    "line": 2,
+    "kind": "loop",
+    "changes": [{ "name": "i", "value": 1 }],
+    "explain": "i becomes 1"
+  },
+  {
+    "seq": 5,
+    "line": 3,
+    "kind": "assign",
+    "changes": [{ "name": "total", "value": 1 }],
+    "explain": "total = 0 + 1"
+  }
+]

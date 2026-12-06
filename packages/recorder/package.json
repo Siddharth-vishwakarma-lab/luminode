@@ -1,0 +1,27 @@
+{
+  "name": "@luminode/recorder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"require('fs').copyFileSync('src/vm-worker.mjs','dist/vm-worker.mjs')\"",
+    "typecheck": "tsc -p tsconfig.typecheck.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@luminode/core": "workspace:*",
+    "acorn": "^8.14.1",
+    "astring": "^1.9.0"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.9"
+  }
+}
